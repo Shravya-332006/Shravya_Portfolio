@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shravya Rama Harikant | AI & Cloud Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Shravya Rama Harikant - Pre-Final Year B.E. Computer Science & Engineering Student, AI & Cloud Developer. Highly skilled in Full-Stack Web Development, Data Science, and Machine Learning.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background grid decoration -->
+    <div class="bg-grid-overlay"></div>
+    <div class="bg-gradient-glow"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Shravya<span class="logo-accent">.RH /&gt;</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#timeline" class="nav-link">Milestones</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-tagline">
+                    <span class="pulse-dot"></span> Available for Opportunities
+                </div>
+                <h1 class="hero-name">Shravya Rama Harikant</h1>
+                <h2 class="hero-title">Pre-Final Year B.E. Computer Science &amp; Engineering Student | AI &amp; Cloud
+                    Developer</h2>
+                <p class="hero-summary">
+                    Driven pre-final year engineering student with an <strong>8.63 CGPA</strong>. Proven track record in
+                    Full-Stack Web Development, Data Science, and Machine Learning. Passionate about building
+                    software-only solutions that drive societal benefit, with practical experience deploying automated
+                    agentic workflows and publishing deep learning research.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor"
+                            stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-graphic-container">
+                <div class="tech-graphic">
+                    <div class="circle outer"></div>
+                    <div class="circle middle"></div>
+                    <div class="circle inner"></div>
+                    <div class="core-node">
+                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="#06b6d4" stroke-width="1.5" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info">
+                    <p class="about-text">
+                        I am pursuing my Bachelor of Engineering in Computer Science & Engineering. With a strong
+                        academic foundation (current CGPA of <strong>8.63</strong>), I focus on building efficient,
+                        automated, and scalable intelligent systems.
+                    </p>
+                    <p class="about-text">
+                        My development philosophy centers on creating clean, structured code that solves real-world
+                        issues. I enjoy the intersection of Full-Stack Web Technologies, Cloud Ecosystems, and Applied
+                        Artificial Intelligence.
+                    </p>
+
+                    <div class="academic-stats">
+                        <div class="stat-card">
+                            <div class="stat-value">8.63</div>
+                            <div class="stat-label">CGPA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">CSE</div>
+                            <div class="stat-label">B.E. Specialization</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">100%</div>
+                            <div class="stat-label">Commitment</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-philosophy">
+                    <h3 class="philosophy-title">Development Philosophy</h3>
+                    <ul class="philosophy-list">
+                        <li>
+                            <div class="icon-wrapper">
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="#06b6d4" stroke-width="2"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Societal Benefit Focus:</strong> Developing targeted software solutions that
+                                streamline workflows and support user accessibility.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-wrapper">
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="#06b6d4" stroke-width="2"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Autonomous Workflows:</strong> Leveraging advanced agentic systems to scale
+                                execution and eliminate engineering overhead.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-wrapper">
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="#06b6d4" stroke-width="2"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Research-Backed Engineering:</strong> Designing pipelines built on proven
+                                research foundations, such as CNNs and deep learning.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise & Technical Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Group 1: Core Languages -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Core Languages</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript (ES6)</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Group 2: Frameworks & Tools -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Frameworks &amp; Tools</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Version Control</span>
+                        <span class="skill-tag">Postman API Testing</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+
+                <!-- Group 3: Specialized Domains -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                                </path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Specialized Domains</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">Convolutional Neural Networks (CNN)</span>
+                        <span class="skill-tag">Data Science</span>
+                        <span class="skill-tag">Machine Learning</span>
+                    </div>
+                </div>
+
+                <!-- Group 4: Cloud Ecosystems -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Cloud Ecosystems</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Google Cloud Platform (GCP)</span>
+                        <span class="skill-tag">Google Arcade Basecamp</span>
+                        <span class="skill-tag">Google AI Studio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header-top">
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                            <div class="project-tag">Web App</div>
+                        </div>
+                        <h3 class="project-title">Placement Pro</h3>
+                        <div class="project-subtitle">Full-Stack Web Application (Solve-A-Thon 1.0)</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Led an engineering team in a hackathon to build an automation prototype.</li>
+                            <li>Centralized, tracked, and streamlined campus placement management.</li>
+                            <li>Implemented a secure authentication flow with email validation and a custom "show
+                                password" toggle.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header-top">
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                            <div class="project-tag">Machine Learning</div>
+                        </div>
+                        <h3 class="project-title">Farm-Friend</h3>
+                        <div class="project-subtitle">ML-Based Crop Price Forecasting System</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Data Science</span>
+                            <span class="tech-tag">Git</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Acted as Project Lead defining software-only architectural layouts optimized for mobile
+                                interfaces.</li>
+                            <li>Integrated classical Machine Learning forecasting models to project localized crop
+                                pricing based on historical trends for societal benefit.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header-top">
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                            <div class="project-tag">Deep Learning</div>
+                        </div>
+                        <h3 class="project-title">DigitVision</h3>
+                        <div class="project-subtitle">Handwritten Digit Recognition Pipeline</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">Deep Learning</span>
+                            <span class="tech-tag">Computer Vision</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Managed a 4-member technical team through the full software lifecycle.</li>
+                            <li>Developed a Convolutional Neural Network (CNN) pipeline on the MNIST dataset to
+                                automatically classify digits.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-header-top">
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                            <div class="project-tag">Agentic AI</div>
+                        </div>
+                        <h3 class="project-title">AI Shopping Agent</h3>
+                        <div class="project-subtitle">Google Agentic Capstone Workflow</div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Google ADK</span>
+                            <span class="tech-tag">Google AI Studio</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Engineered an autonomous multi-agent system utilizing Google's Agent Development Kit
+                                (ADK) framework during Google's AI Agent Intensive.</li>
+                            <li>Orchestrated deterministic agent-to-agent communication protocols.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones Timeline Section -->
+        <section id="timeline" class="timeline-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Experience &amp; Milestones</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Milestone 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Nov 2025</div>
+                        <h3 class="timeline-title">Web Technology Intern</h3>
+                        <h4 class="timeline-institution">Internpe</h4>
+                        <p class="timeline-description">
+                            Engineered 5+ responsive frontend interfaces to optimize platform interactivity, managed
+                            cross-browser checking, and systematically resolved layout styling anomalies to reduce
+                            rendering inconsistencies by 15%.
+                        </p>
+                        <div class="badge-verified">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="badge-icon">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Verified Achievement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Academic Milestone</div>
+                        <h3 class="timeline-title">Academic Publication</h3>
+                        <h4 class="timeline-institution">IEEE Conference Format</h4>
+                        <p class="timeline-description">
+                            Published a peer-reviewed research survey paper focused on Convolutional Neural Networks
+                            (CNN) and Deep Learning, formatting the final camera-ready layout in IEEE conference format.
+                        </p>
+                        <div class="badge-verified">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="badge-icon">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Verified Achievement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Professional Program</div>
+                        <h3 class="timeline-title">Google Cloud Arcade Basecamp</h3>
+                        <h4 class="timeline-institution">Google Cloud Skills Boost</h4>
+                        <p class="timeline-description">
+                            Engaged in hands-on cloud environment challenges, mastering core concepts in cloud architecture,
+                            virtual machine deployment, and data management tracks through active platform simulations.
+                        </p>
+                        <div class="badge-verified">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="badge-icon">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Active Participant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-header">
+                <h2 class="section-title">Contact Portal</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle">Get In Touch</h3>
+                    <p class="contact-description">
+                        I am always interested in discussing new cloud deployments, machine learning architectures, and
+                        full-stack challenges. Reach out through my email or LinkedIn!
+                    </p>
+
+                    <div class="contact-links">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <span class="label">Email</span>
+                                <a href="mailto:shravyaharikant@gmail.com" class="link">shravyaharikant@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                    fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <span class="label">LinkedIn</span>
+                                <a href="https://linkedin.com/in/shravya-rama-harikant-245b2b310" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="link">linkedin.com/in/shravya-rama-harikant-245b2b310</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="formName">Name</label>
+                            <input type="text" id="formName" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="formEmail">Email Address</label>
+                            <input type="email" id="formEmail" name="email" required
+                                placeholder="your.email@example.com">
+                            <span class="validation-message" id="emailValidationMsg"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="formMessage">Message</label>
+                            <textarea id="formMessage" name="message" rows="5" required
+                                placeholder="How can we collaborate?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                            <span>Send Message</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                        <div class="form-feedback" id="formFeedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-note">Designed &amp; Developed with precision by Shravya Rama Harikant.</p>
+            <div class="footer-socials">
+                <a href="mailto:shravyaharikant@gmail.com" aria-label="Email Address">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com/in/shravya-rama-harikant-245b2b310" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+            </div>
+            <p class="footer-copyright">&copy; 2026 Shravya Rama Harikant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
